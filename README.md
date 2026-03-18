@@ -27,17 +27,6 @@ The model uses the following customer attributes:
 - Number of Web Visits per Month
 These features are scaled using StandardScaler before clustering.
 
-🏗️ Project Structure
-CustomerSegmentationClustering/
-│
-├── app.py                          # Streamlit app
-├── customer_segmentation_kmeans.pkl # Trained K-Means model
-├── scaler.pkl                       # Fitted StandardScaler
-├── data/                            # (Optional) Raw or processed data
-├── notebooks/                       # (Optional) EDA and training notebooks
-└── README.md
-
-
 Running the Streamlit App
 1. Install dependencies
 pip install streamlit pandas numpy scikit-learn joblib
