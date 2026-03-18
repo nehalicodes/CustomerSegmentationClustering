@@ -1,3 +1,4 @@
+<img width="1895" height="930" alt="Customer Segmentation using kmeans" src="https://github.com/user-attachments/assets/5cd9bb2e-f338-4e7d-a1f1-af18a44884ea" />
 📘 Customer Segmentation Using K‑Means Clustering
 This project applies unsupervised machine learning to segment customers based on their purchasing behavior. Using K‑Means clustering, the model groups customers into meaningful segments that can support marketing strategies, personalization, and business insights. A Streamlit web app is included to allow interactive prediction of a customer’s segment based on input features.
 
